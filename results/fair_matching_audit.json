@@ -1,0 +1,119 @@
+{
+  "dev_1650": {
+    "n_pulses": 1650,
+    "joint_v1": 442,
+    "fair_v1": 442,
+    "diff_v1": 0,
+    "joint_v2": 778,
+    "fair_v2": 778,
+    "diff_v2": 0,
+    "ambig_all_ev_in_tol": 0,
+    "ambig_v1_final_in_tol": 0,
+    "ambig_v2_final_in_tol": 0
+  },
+  "heldout_750": {
+    "n_pulses": 750,
+    "joint_v1": 157,
+    "fair_v1": 157,
+    "diff_v1": 0,
+    "joint_v2": 358,
+    "fair_v2": 358,
+    "diff_v2": 0,
+    "ambig_all_ev_in_tol": 0,
+    "ambig_v1_final_in_tol": 0,
+    "ambig_v2_final_in_tol": 0
+  },
+  "heldout_per_pointing": {
+    "PM0025_021": {
+      "n": 50,
+      "v1": 28,
+      "v2": 30,
+      "net_gain": 2
+    },
+    "PM0030_003": {
+      "n": 50,
+      "v1": 34,
+      "v2": 37,
+      "net_gain": 3
+    },
+    "PM0036_026": {
+      "n": 50,
+      "v1": 27,
+      "v2": 32,
+      "net_gain": 5
+    },
+    "PM0044_033": {
+      "n": 50,
+      "v1": 0,
+      "v2": 37,
+      "net_gain": 37
+    },
+    "PM0068_002": {
+      "n": 50,
+      "v1": 15,
+      "v2": 33,
+      "net_gain": 18
+    },
+    "PM0081_023": {
+      "n": 50,
+      "v1": 3,
+      "v2": 4,
+      "net_gain": 1
+    },
+    "PM0093_024": {
+      "n": 50,
+      "v1": 2,
+      "v2": 7,
+      "net_gain": 5
+    },
+    "PM0094_004": {
+      "n": 50,
+      "v1": 0,
+      "v2": 12,
+      "net_gain": 12
+    },
+    "PM0100_038": {
+      "n": 50,
+      "v1": 0,
+      "v2": 3,
+      "net_gain": 3
+    },
+    "PM0119_017": {
+      "n": 50,
+      "v1": 14,
+      "v2": 36,
+      "net_gain": 22
+    },
+    "PM0132_036": {
+      "n": 50,
+      "v1": 0,
+      "v2": 32,
+      "net_gain": 32
+    },
+    "PM0144_020": {
+      "n": 50,
+      "v1": 15,
+      "v2": 30,
+      "net_gain": 15
+    },
+    "PM0145_002": {
+      "n": 50,
+      "v1": 4,
+      "v2": 8,
+      "net_gain": 4
+    },
+    "PM0149_019": {
+      "n": 50,
+      "v1": 0,
+      "v2": 21,
+      "net_gain": 21
+    },
+    "PM0153_004": {
+      "n": 50,
+      "v1": 15,
+      "v2": 36,
+      "net_gain": 21
+    }
+  },
+  "all_15_pointings_net_positive": true
+}

@@ -1,0 +1,93 @@
+{
+  "survey": {
+    "name": "Parkes Multibeam Pulsar Survey (PMPS)",
+    "total_beams": 41280,
+    "cumulative_beam_hours": 24011.86,
+    "n_channels": 96,
+    "fch1_mhz": 1516.5,
+    "foff_mhz": -3.0,
+    "bw_mhz": 288.0,
+    "tsamp_s": 0.00025,
+    "nbits": 1,
+    "sefd_jy": 43.75,
+    "beta_1bit": 1.253314,
+    "beam_fwhm_deg": 0.2333
+  },
+  "transientx": {
+    "docker_image": "ypmen/pulsarx",
+    "docker_digest": "ypmen/pulsarx@sha256:1d2820887609397da4f246373ab61e543e2f668eb7d84c4f53b43863cd29f69b",
+    "image_created": "2026-01-13T11:57:14.5171887+01:00",
+    "verbatim_cli_command": "transientx_fil -v -t 4 --td 40 --maxw 0.5 -l 20 --overlap 0.0 --baseline 0.0 0.0 --thre 7 --zapthre 3.0 --zap 0-7 --ddplan ddplan_wide.txt -o <prefix> -f <input.fil>",
+    "search_snr_threshold": 7.0,
+    "thre5_subthreshold_run": 5.0,
+    "block_length_s": 20.0,
+    "overlap_s": 0.0,
+    "width_range_ms": [50.0, 500.0],
+    "dm_range": [0.0, 8250.0],
+    "zap_channels": "0-7"
+  },
+  "replot_fil": {
+    "docker_image": "ypmen/pulsarx",
+    "docker_digest": "ypmen/pulsarx@sha256:1d2820887609397da4f246373ab61e543e2f668eb7d84c4f53b43863cd29f69b",
+    "verbatim_cli_command": "replot_fil -t 4 --candfile <stage4.cands> -f <input.fil> --nw 20",
+    "threads": 4,
+    "nw": 20
+  },
+  "sifting_v2_frozen": {
+    "stage1_multibeam": {
+      "dm_min": 15.0,
+      "time_bucket_mjd_decimals": 5,
+      "allow_single_beam": true,
+      "allow_adjacent_2_or_3_beam_cluster": true,
+      "manyDM_hits_min": 5
+    },
+    "stage2_verification": {
+      "best_dm_min": 15.0,
+      "best_s_min": 6.5,
+      "fixed_zero_dm_ratio_min": 1.04,
+      "neg_dm_ratio_min": 1.10,
+      "max_channel_frac_max": 0.15,
+      "n_subbands_positive_min": 3,
+      "adaptive_dm_tol": "max(60.0, 0.45 * dm0, 0.55 * w_ms / 0.93)"
+    },
+    "stage3_nonadj_common_mode": {
+      "n_nonadj_beams_checked": 3,
+      "snr_thresh": 4.5,
+      "n_beams_hit_veto": 2,
+      "median_ratio_veto": 0.35
+    },
+    "stage3b_wide_clean": {
+      "applied_for_width_ms_ge": 200.0,
+      "note": "Red-noise ratio (red) and flat-dropout check over +/- 18 s dedispersed window"
+    },
+    "stage4_v1_legacy_periodic_veto": {
+      "scope": "beam_level_periodic_rfi_veto",
+      "description": "Vetoed entire beam if FFA/periodicity RFI was detected anywhere in the beam"
+    },
+    "stage4_v2_single_pulse_veto": {
+      "scope": "non_adjacent_beam_bidir_branch",
+      "positive_dm_branch": "n_bidir(|z_dm|>=4.5) >= 2 OR (n_beams>=3 AND median(|z_dm|) > max(4.0, 0.35 * s2_sbest))",
+      "zero_dm_branch": "n_bidir(|z_dm0|>=5.0) >= 2 AND max(|z_dm0|) > max(6.0, 0.65 * s2_sbest)",
+      "manual_diagnostic_note": "Single adjacent-beam reverse dip (e.g., PM0011_042D1 -6.21 sigma) is manual verification evidence"
+    },
+    "stage5_v1_replot_boxcar_cut": {
+      "replot_dm_min": 20.0,
+      "replot_snr_min": 6.5,
+      "replot_width_ms_range": [50.0, 600.0]
+    },
+    "stage5_v2_blind_profile_w50_cut": {
+      "replot_dm_min": 20.0,
+      "replot_snr_min": 6.5,
+      "center_source": "blind s5_replot_t_s (or t_det_s fallback) - zero injected truth leakage",
+      "w50_meas_ms_range": [20.0, 600.0]
+    }
+  },
+  "stage6_thre5_prefilter": {
+    "source_table": "thre5_survivors.tsv (1,087,592 TX S/N>=5 survivors)",
+    "selection_count": 76370,
+    "snr_range": [6.0, 7.0],
+    "dm_min": 15.0,
+    "wide_or_high_dm": "dm > 1000.0 or width_ms >= 200.0",
+    "exclusions": "Beams marked KNOWN in all_0929b_summary.tsv or matched_psr in identity_v2.tsv"
+  }
+}

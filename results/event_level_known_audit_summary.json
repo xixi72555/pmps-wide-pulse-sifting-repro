@@ -1,0 +1,43 @@
+{
+  "Stage3b_4478": {
+    "total": 4478,
+    "ptd_events": 0,
+    "dm_compat": 4303,
+    "phase_ok": 4364,
+    "verdict_counts": {
+      "CONFIRMED_KNOWN_EVENT": 4206,
+      "POSSIBLE_ASSOC_DM_ONLY": 97,
+      "UNRESOLVED_OFFSET_IN_KNOWN_BEAM": 17,
+      "CONFIRMED_PHASE_ALIGNED": 158
+    },
+    "wide_ge200_counts": {
+      "CONFIRMED_KNOWN_EVENT": 69,
+      "POSSIBLE_ASSOC_DM_ONLY": 26,
+      "UNRESOLVED_OFFSET_IN_KNOWN_BEAM": 5,
+      "CONFIRMED_PHASE_ALIGNED": 28
+    }
+  },
+  "Stage4_346": {
+    "total": 346,
+    "ptd_events": 0,
+    "dm_compat": 304,
+    "phase_ok": 222,
+    "verdict_counts": {
+      "UNRESOLVED_OFFSET_IN_KNOWN_BEAM": 34,
+      "POSSIBLE_ASSOC_DM_ONLY": 90,
+      "CONFIRMED_KNOWN_EVENT": 214,
+      "CONFIRMED_PHASE_ALIGNED": 8
+    },
+    "wide_ge200_counts": {
+      "POSSIBLE_ASSOC_DM_ONLY": 70,
+      "UNRESOLVED_OFFSET_IN_KNOWN_BEAM": 16,
+      "CONFIRMED_KNOWN_EVENT": 16,
+      "CONFIRMED_PHASE_ALIGNED": 2
+    }
+  },
+  "peryton": {
+    "w50_meas_ms": 46.2,
+    "w10_meas_ms": 212.9,
+    "prof_snr": 25.23
+  }
+}

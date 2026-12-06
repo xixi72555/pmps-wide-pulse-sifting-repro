@@ -1,0 +1,4 @@
+domain	n_inj	uproxy_sn8_k	uproxy_sn8_pct	uproxy_sn7_k	uproxy_sn7_pct	blind_v1_k	blind_v1_pct	blind_v1_ci95	blind_v2_k	blind_v2_pct	blind_v2_ci95	dev15_fp_uproxy_sn8	dev15_fp_uproxy_sn7	dev15_fp_blind_v1	dev15_fp_blind_v2	ho15_fp_uproxy_sn8	ho15_fp_uproxy_sn7	ho15_fp_blind_v1	ho15_fp_blind_v2
+COMMON_ALL_DM<=5000 (N=1500)	1500	724	48.27	822	54.8	407	27.13	[19.57,34.42]	719	47.93	[41.17,54.33]	6	16	0	0	47	78	0	0
+COMMON_GAUSS_DM<=5000 (N=900)	900	413	45.89	465	51.67	251	27.89	[21.58,33.72]	436	48.44	[41.0,55.28]	6	16	0	0	47	78	0	0
+COMMON_WIDE_W>=200_DM<=5000 (N=900)	900	421	46.78	470	52.22	190	21.11	[14.4,27.69]	377	41.89	[33.9,49.37]	6	16	0	0	47	78	0	0

@@ -1,0 +1,68 @@
+{
+  "pointing": "PM0044_033",
+  "target_beam": "PM0044_03311",
+  "stratum": "MEDIUM",
+  "docker_image": "ypmen/pulsarx@sha256:1d2820887609397da4f246373ab61e543e2f668eb7d84c4f53b43863cd29f69b",
+  "elapsed_s": 148.7,
+  "uninjected_target_funnel": {
+    "raw_cands": 28,
+    "events": 8,
+    "s1": 7,
+    "s2": 1,
+    "s3": 0,
+    "s3b": 0,
+    "s4_v1": 0,
+    "s4_v2": 0,
+    "s5_v1": 0,
+    "s5_v2": 0
+  },
+  "n_injected": 50,
+  "joint_v1": 0,
+  "joint_v2": 37,
+  "net_gain": 37,
+  "fair_v1": 0,
+  "fair_v2": 37,
+  "fair_diff_v1": 0,
+  "fair_diff_v2": 0,
+  "ambig_all_ev_in_tol": 0,
+  "ambig_v1_final_in_tol": 0,
+  "ambig_v2_final_in_tol": 0,
+  "rescue_counts": {
+    "S4_ONLY": 31,
+    "BOTH_S4_S5": 6
+  },
+  "by_width": {
+    "50ms": {
+      "n": 10,
+      "clear_v1": 0,
+      "clear_v2": 8
+    },
+    "100ms": {
+      "n": 10,
+      "clear_v1": 0,
+      "clear_v2": 9
+    },
+    "200ms": {
+      "n": 10,
+      "clear_v1": 0,
+      "clear_v2": 7
+    },
+    "350ms": {
+      "n": 10,
+      "clear_v1": 0,
+      "clear_v2": 7
+    },
+    "500ms": {
+      "n": 10,
+      "clear_v1": 0,
+      "clear_v2": 6
+    }
+  },
+  "archived_heldout_comparison": {
+    "n_archived": 50,
+    "archived_v1": 0,
+    "archived_v2": 37,
+    "v1_exact_pulse_matches": 50,
+    "v2_exact_pulse_matches": 50
+  }
+}

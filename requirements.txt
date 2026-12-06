@@ -1,0 +1,12 @@
+# Reproducible submission bundle Python requirements
+#
+# 1. Offline verification (`python3 scripts/reproduce_all.py`)
+#    Requires ONLY Python >= 3.10 standard library (zero external packages).
+#
+# 2. Raw filterbank (.fil) synthetic injection, blind sifting & single-pointing rerun
+#    (`python3 scripts/run_single_pointing_repro.py` and `experiment_scripts/*.py`):
+#    Requires Docker (pinned image in `config/pipeline_params.json`) plus:
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+riptide-ffa>=0.2.5
